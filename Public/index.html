@@ -1,1 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b0a">
+  <meta name="description" content="Tiago Codage — création de sites internet sur mesure.">
+  <title>Tiago Codage — Digital, sans limites.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">T<span>.</span></span><span>TIAGO <b>CODAGE</b></span></a>
+    <div class="top-right"><span class="live-dot"></span><span>SYSTÈME OPÉRATIONNEL</span><a class="nav-link" href="#services">SERVICES</a></div>
+  </header>
 
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="tiny-square"></span> DÉVELOPPEMENT WEB · INDÉPENDANT</div>
+        <h1>Votre idée.<br><span>Mon code.</span><br>Votre univers.</h1>
+        <p class="intro">Des sites internet conçus avec précision, pensés pour votre projet et développés pour faire la différence.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="openRequest">DEMANDER MON SITE INTERNET <span>↗</span></button>
+          <a class="text-btn" href="#services">DÉCOUVRIR <span>↓</span></a>
+        </div>
+        <div class="hero-foot"><span>01 / CRÉATION SUR MESURE</span><span>FRANCE · EN LIGNE</span></div>
+      </div>
+      <div class="visual">
+        <div class="visual-grid"></div>
+        <div class="orb"></div>
+        <div class="code-window">
+          <div class="window-head"><div class="lights"><i></i><i></i><i></i></div><span>project.config</span><span class="window-status">● LIVE</span></div>
+          <div class="code-lines">
+            <div><em>01</em><span class="purple">const</span> <b>project</b> = {</div>
+            <div><em>02</em>&nbsp;&nbsp;vision: <strong>"YOUR IDEA"</strong>,</div>
+            <div><em>03</em>&nbsp;&nbsp;design: <strong>"UNIQUE"</strong>,</div>
+            <div><em>04</em>&nbsp;&nbsp;quality: <strong>"PREMIUM"</strong>,</div>
+            <div><em>05</em>&nbsp;&nbsp;status: <span class="green">"READY"</span></div>
+            <div><em>06</em>};</div>
+            <div class="terminal-line"><em>07</em><span class="green">▸</span> waiting_for_your_idea<span class="cursor"></span></div>
+          </div>
+          <div class="window-bottom"><span>TIAGO.DEV</span><span>BUILD SOMETHING GREAT.</span></div>
+        </div>
+        <div class="visual-tag tag-a">DESIGN <b>01</b></div>
+        <div class="visual-tag tag-b">DEVELOPMENT <b>02</b></div>
+        <div class="crosshair cross-one">+</div><div class="crosshair cross-two">+</div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-kicker">[ CE QUE JE PROPOSE ]</div>
+      <div class="services-head"><h2>Du premier croquis<br>au <span>site en ligne.</span></h2><p>Chaque projet commence par une idée. Le formulaire me permet de comprendre la vôtre et d'étudier votre demande.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><span>01 /</span><div class="service-icon">⌘</div><h3>Site vitrine</h3><p>Présentez votre activité avec une présence en ligne claire et professionnelle.</p></article>
+        <article class="service-card"><span>02 /</span><div class="service-icon">▤</div><h3>Interface web</h3><p>Des espaces et tableaux de bord adaptés à vos besoins.</p></article>
+        <article class="service-card"><span>03 /</span><div class="service-icon">↗</div><h3>Projet personnalisé</h3><p>Une idée particulière ? Décrivez-la et discutons de sa réalisation.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">T<span>.</span></span><span>TIAGO <b>CODAGE</b></span></a><span>© 2026 TIAGO CODAGE — TOUS DROITS RÉSERVÉS</span><span class="footer-code">DESIGNED TO BUILD.</span></footer>
+
+  <div class="modal-backdrop" id="requestModal" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-modal" id="closeRequest" aria-label="Fermer">×</button>
+      <div class="modal-kicker"><span class="live-dot"></span> NOUVELLE DEMANDE / TC-001</div>
+      <h2 id="modalTitle">Parlons de<br><span>votre projet.</span></h2>
+      <p class="modal-intro">Connectez votre compte Discord pour envoyer une demande. Les champs marqués * sont obligatoires.</p>
+      <button class="discord-btn" id="discordLogin"><span class="discord-logo">◉</span> CONTINUER AVEC DISCORD <span>↗</span></button>
+      <div class="form-divider"><span>APRÈS CONNEXION</span></div>
+      <form id="requestForm">
+        <label for="projectTitle">TITRE DU PROJET <i>*</i></label>
+        <input id="projectTitle" name="title" maxlength="100" placeholder="Ex. Site vitrine pour mon entreprise" required>
+        <label for="projectDescription">DESCRIPTION <i>*</i></label>
+        <textarea id="projectDescription" name="description" rows="5" maxlength="3000" placeholder="Décrivez votre idée, vos besoins et les fonctionnalités souhaitées..." required></textarea>
+        <label for="firstName">VOTRE PRÉNOM <i>*</i></label>
+        <input id="firstName" name="firstName" maxlength="60" placeholder="Votre véritable prénom" required>
+        <div class="identity" id="identity">Connexion Discord nécessaire pour envoyer votre demande.</div>
+        <button class="primary-btn submit-btn" type="submit">ENVOYER MA DEMANDE <span>↗</span></button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+      <p class="privacy-note">Vos informations sont transmises uniquement au système de traitement des demandes Tiago Codage.</p>
+    </section>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
