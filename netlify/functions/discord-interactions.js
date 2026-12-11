@@ -12,7 +12,7 @@ export default async event=>{
   const headers=event.headers||{};
   const signature=headers["x-signature-ed25519"]||headers["X-Signature-Ed25519"];
   const timestamp=headers["x-signature-timestamp"]||headers["X-Signature-Timestamp"];
-  if(!signature||!timestamp||!verifyKey(raw,signature,timestamp,env("DISCORD_PUBLIC_KEY")))return {statusCode:401,body:"Invalid request signature"};
+ if(!signature||!timestamp||!(await verifyKey(raw,signature,timestamp,env("DISCORD_PUBLIC_KEY"))))return {statusCode:401,body:"Invalid request signature"};
   const interaction=JSON.parse(raw);
   if(interaction.type===1)return {statusCode:200,headers:{"Content-Type":"application/json"},body:JSON.stringify({type:1})};
   const data=interaction.data||{},custom=String(data.custom_id||"");
